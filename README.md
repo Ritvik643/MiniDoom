@@ -1,4 +1,4 @@
-# DoomPy: 3D Raycasting Engine & Game
+# MiniDoom: 3D Raycasting Engine & Game
 
 A retro-style 3D raycasting game engine built from scratch in Python. Inspired by classic shooters like *Wolfenstein 3D* and *DOOM*, this project uses Pygame for graphics rendering/sound and Numba for high-performance CPU-based raycasting math.
 
@@ -35,7 +35,7 @@ Make sure you have **Python 3.9+** installed on your system.
 ### 1. Clone or Download
 Ensure your terminal is navigated to the project directory:
 ```bash
-cd /path/to/Python-DOOM-master
+cd /path/to/MiniDoom
 ```
 
 ### 2. Install Dependencies
